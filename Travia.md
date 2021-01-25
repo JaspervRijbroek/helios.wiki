@@ -7,3 +7,6 @@ There are 3 parts to this game.
 
 About userIDs, it seems that if the userID is below 100 the game will not accept your ID,
 and strange things happen.
+
+When submitting something else as securitytoken and userid you can use them as username and password.
+The client will use the userid and token supplied in the response of the get permanentsession request.
