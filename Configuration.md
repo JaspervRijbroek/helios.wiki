@@ -10,7 +10,7 @@ An example of a configuration file can be:
          "user": "root",
          "pass": "root",
          "name": "helios"
-    }
+    },
     "servers": {
         "http": {
             "port": 3000
