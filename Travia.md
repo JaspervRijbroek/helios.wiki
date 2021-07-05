@@ -10,3 +10,5 @@ and strange things happen.
 
 When submitting something else as securitytoken and userid you can use them as username and password.
 The client will use the userid and token supplied in the response of the get permanentsession request.
+
+When the XMPP servers sends a server message to a user, this has to come from the `.engine.engine` user of the server prefixed with whatever prefix the username of the XMPP user has. Otherwise the messages will be ignored.
